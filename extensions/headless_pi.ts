@@ -10,7 +10,12 @@ export default function (pi: any) {
   const skillRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'pi-headless-pi-skill-'));
   let skillPathPromise: Promise<string> | null = null;
 
-  const renderHeadlessSkill = () => `# Headless Pi Runtime Skill
+  const renderHeadlessSkill = () => `---
+name: headless-pi-runtime
+description: Runtime skill exposing the run_headless_pi tool for headless subprocess execution
+---
+
+# Headless Pi Runtime Skill
 
 This runtime SKILL.md exposes the native 'run_headless_pi' tool provided by the headless_pi extension.
 

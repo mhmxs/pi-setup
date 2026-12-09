@@ -1,12 +1,18 @@
 {
-  "lastChangelogVersion": "0.87.1",
+  "lastChangelogVersion": "1.5.2",
+  "defaultProvider": "github-copilot",
+  "defaultModel": "kimi-k3",
   "theme": "dark",
+  "skills": [
+    "skills/local.md"
+  ],
   "packages": [
     "npm:pi-sub-agent",
     "npm:pi-web-access",
     "npm:billion-context",
     "npm:pi-graft",
-    "npm:pi-plan"
+    "npm:pi-plan",
+    "npm:billion-context-pi"
   ],
   "agents": {
     "worker": {
@@ -20,5 +26,9 @@
     "inheritEnv": true
   },
   "hideThinkingBlock": true,
-  "tuiMode": "regular"
+  "tuiMode": "regular",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-sub-agent\",\"scope\":\"user\"}": "0.2.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+  }
 }

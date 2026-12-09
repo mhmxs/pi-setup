@@ -20,7 +20,12 @@ async function getLaya() {
 }
 
 function renderDecisionMakerSkill() {
-  return `# Decision Maker (runtime)
+  return `---
+name: decision-maker-runtime
+description: Runtime skill exposing the decision_maker tool for choosing between options.
+---
+
+# Decision Maker (runtime)
 
 This runtime SKILL.md exposes the native 'decision_maker' tool provided by the extension.
 

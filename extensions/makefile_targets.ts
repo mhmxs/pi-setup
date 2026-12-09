@@ -33,7 +33,12 @@ function parseTargetsFromMakefile(content: string): { name: string; help?: strin
 }
 
 function renderMakefileTargetsSkill() {
-  return `# Makefile Targets (runtime)
+  return `---
+name: makefile-targets-runtime
+description: Runtime skill exposing the makefile_targets tool for discovering Makefile targets and returning matches.
+---
+
+# Makefile Targets (runtime)
 
 This runtime SKILL.md exposes the native 'makefile_targets' tool provided by the extension.
 
